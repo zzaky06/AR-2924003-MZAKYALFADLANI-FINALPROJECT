@@ -11,9 +11,18 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Pertemuan 11.unity
     guid: b034c3de3b31448c797d1fe8dcdb2576
-  - enabled: 1
+  - enabled: 0
     path: Assets/pp11.1.unity
     guid: 4834f7d8d1fe545b58041a1652e051cc
+  - enabled: 0
+    path: Assets/Pertemuan12_ARInteraction.unity
+    guid: 0827f922e6e0048aa9ec45e379446b2d
+  - enabled: 0
+    path: Assets/Before_p13_testing.unity
+    guid: f8642d462e1244909aa623ac737b98c6
+  - enabled: 1
+    path: Assets/UAS_Motherboard.unity
+    guid: 55bdb75685d1042b1b793be5688394cc
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 45c5ffbfd1fd0b54891445a18af470d8,
       type: 2}
